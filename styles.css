@@ -529,6 +529,11 @@ h1 {
     grid-template-columns: 42px minmax(0, 1fr);
   }
 
+  .catalog-item > div {
+    grid-column: 2;
+    min-width: 0;
+  }
+
   .catalog-item p,
   .catalog-item a {
     grid-column: 2;
@@ -562,6 +567,24 @@ h1 {
   .hero-board,
   .category-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .catalog-header {
+    padding: 16px;
+  }
+
+  .catalog-item {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .catalog-item .idx {
+    font-size: 16px;
+  }
+
+  .catalog-item h4 {
+    font-size: 17px;
   }
 
   .metric.primary {
